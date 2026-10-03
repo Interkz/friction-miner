@@ -1,0 +1,6 @@
+{"type": "session_meta", "timestamp": "2026-01-06T12:00:00Z", "payload": {"id": "synthetic-codex-sort", "cwd": "synthetic-demo"}}
+{"type": "response_item", "timestamp": "2026-01-06T12:00:00Z", "payload": {"type": "message", "role": "user", "content": [{"type": "input_text", "text": "Sort the sample scores from highest to lowest."}]}}
+{"type": "response_item", "timestamp": "2026-01-06T12:00:01Z", "payload": {"type": "message", "role": "assistant", "content": [{"type": "output_text", "text": "Sorted from lowest to highest."}]}}
+{"type": "response_item", "timestamp": "2026-01-06T12:00:02Z", "payload": {"type": "message", "role": "user", "content": [{"type": "input_text", "text": "No, reverse the order. Highest first."}]}}
+{"type": "response_item", "timestamp": "2026-01-06T12:00:03Z", "payload": {"type": "message", "role": "assistant", "content": [{"type": "output_text", "text": "The scores are now 9, 6, 2."}]}}
+{"type": "response_item", "timestamp": "2026-01-06T12:00:04Z", "payload": {"type": "message", "role": "user", "content": [{"type": "input_text", "text": "That is the order I wanted."}]}}

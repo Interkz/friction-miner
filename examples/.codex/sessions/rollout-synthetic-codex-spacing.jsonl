@@ -1,0 +1,4 @@
+{"type": "session_meta", "timestamp": "2026-01-05T12:00:00Z", "payload": {"id": "synthetic-codex-spacing", "cwd": "synthetic-demo"}}
+{"type": "response_item", "timestamp": "2026-01-05T12:00:00Z", "payload": {"type": "message", "role": "user", "content": [{"type": "input_text", "text": "Change the card padding from 12 to 16 pixels."}]}}
+{"type": "response_item", "timestamp": "2026-01-05T12:00:01Z", "payload": {"type": "message", "role": "assistant", "content": [{"type": "output_text", "text": "The padding is now 16 pixels."}]}}
+{"type": "response_item", "timestamp": "2026-01-05T12:00:02Z", "payload": {"type": "message", "role": "user", "content": [{"type": "input_text", "text": "Looks good, keep it."}]}}
