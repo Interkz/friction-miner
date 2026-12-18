@@ -165,7 +165,12 @@ def validate_verdict(verdict, episode):
     original = episode["context"]
     original_texts = [original.get("user", ""), original.get("previous_user", ""),
                       *original.get("before", []), original.get("after", "")]
-    if not isinstance(quote, str) or not quote.strip() or not any(contains_source_quote(quote, t) for t in [c["user"], c["previous_user"], *c["before"], c["after"]]) or not any(contains_source_quote(quote, t) for t in original_texts):
+    if not isinstance(quote, str) or not quote.strip():
+        raise JudgeError("Evidence quote is not verbatim in supplied context")
+    judge_texts = [c["user"], c["previous_user"], *c["before"], c["after"]]
+    in_judge_excerpt = any(contains_source_quote(quote, text) for text in judge_texts)
+    in_stored_source = any(contains_source_quote(quote, text) for text in original_texts)
+    if not (in_judge_excerpt and in_stored_source):
         raise JudgeError("Evidence quote is not verbatim in supplied context")
     return {k: verdict[k] for k in required if k != "id"}
 

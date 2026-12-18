@@ -55,7 +55,6 @@ Judgments resume from ignored `.friction-cache/`. Cache keys include excerpts, b
 - Labels are **interpretations of excerpts, not causes**, fault scores, personality assessments or measured failure rates. A suggested rewrite does not prove the user caused a problem.
 - A final assistant message may mean normal completion. “Possible abandonment” is only a candidate signal. Counts and model comparisons describe the selected sample.
 - Long messages preserve their beginnings and endings, with omitted middles explicitly marked. Relevant context may still be absent. Unmarked pasted text cannot reliably be identified.
-- An earlier version cut off message endings and inferred user fault from rewritten prompts. Those blame conclusions were withdrawn. The clipping and judge policy were repaired; that does not turn subsequent labels into causal evidence. Historical cached judgments are visibly flagged, not silently rejudged.
 - Rules miss some friction and flag ordinary conversations. Proposed fixes are hypotheses, not demonstrated improvements.
 
 ## How it's built
@@ -77,6 +76,6 @@ bash scripts/cleanroom.sh
 
 The clean-room script clones the committed source into a temporary directory, creates a fresh venv, installs it, runs the quickstart, and checks all three report artifacts. It also blocks network connections and subprocesses during scanning. It requires Git, Bash, Python 3.12+ and package-index access for installation.
 
-[PRIVACY.md](PRIVACY.md) records the release review. This public repository is a fresh snapshot: the development history, which was built against real logs, is kept private.
+See [PRIVACY.md](PRIVACY.md) for what leaves your machine (by default, nothing). This repository is a fresh snapshot: the development history was built against real logs and is kept private.
 
 MIT licensed; see [LICENSE](LICENSE).
